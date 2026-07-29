@@ -64,6 +64,11 @@ This project is meant for:
 ```bash
 python OmniMintApp.py
 ```
+OR
+```bash
+py OmniMintApp.py
+```
+
 - Or directly click and open the file in your shell/editor.
 
 ## About Me(Author):
